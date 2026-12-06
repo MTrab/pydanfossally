@@ -23,6 +23,7 @@ BOOLEAN_CODES = {
     "radiator_covered",
 }
 PASSTHROUGH_CODES = {
+    "window_state_info",
     "child_lock",
     "mode",
     "work_state",
